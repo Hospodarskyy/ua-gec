@@ -1,0 +1,8 @@
+data/
+runs/*/adapter/
+runs/*/checkpoints/
+runs/*/merged/
+.ipynb_checkpoints/
+__pycache__/
+*.safetensors
+*.bin

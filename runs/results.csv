@@ -1,0 +1,9 @@
+run,variant,split,model,prompt,trained,adapter,train_on,epochs,max_tokens,r,alpha,lr,4bit,copy_keep,train_min,gen_min,fallbacks,f1,precision,recall,tp,fp,fn,merge
+e3_qlora_8b_1ep,model,val,Qwen/Qwen3-8B,base,True,True,train_split,1,3072,16,32,0.0002,True,1.0,56.7,0.0,0,0.5547394193774047,0.7632338787295476,0.4357142857142857,793,246,1027,
+e3_qlora_8b_1ep,model + dash rule,val,Qwen/Qwen3-8B,base,True,True,train_split,1,3072,16,32,0.0002,True,1.0,56.7,0.0,0,0.5537391304347826,0.7545023696682465,0.43736263736263736,796,259,1024,
+e7_eval_bf16,model,val,Qwen/Qwen3-4B-Instruct-2507,base,False,True,train_split,0,3072,16,32,0.0002,True,0.5,0.0,23.8,0,0.5383381456528713,0.6468774094063223,0.460989010989011,839,458,981,True
+e7_eval_bf16,model + dash rule,val,Qwen/Qwen3-4B-Instruct-2507,base,False,True,train_split,0,3072,16,32,0.0002,True,0.5,0.0,23.8,0,0.5391969407265774,0.6418816388467374,0.46483516483516485,846,472,974,True
+e1_eval_bf16,model,val,Qwen/Qwen3-4B-Instruct-2507,base,False,True,train_split,0,3072,16,32,0.0002,True,1.0,0.0,23.6,0,0.5222063037249284,0.75,0.40054945054945057,729,243,1091,True
+e1_eval_bf16,model + dash rule,val,Qwen/Qwen3-4B-Instruct-2507,base,False,True,train_split,0,3072,16,32,0.0002,True,1.0,0.0,23.6,0,0.5267635590216235,0.7422577422577422,0.40824175824175823,743,258,1077,True
+e7_eval_bf16,model x2,val,Qwen/Qwen3-4B-Instruct-2507,base,False,True,train_split,0,3072,16,32,0.0002,True,0.5,0.0,23.5,0,0.5375519335250879,0.6424751718869366,0.4620879120879121,841,468,979,True
+e7_eval_bf16,model x2 + dash rule,val,Qwen/Qwen3-4B-Instruct-2507,base,False,True,train_split,0,3072,16,32,0.0002,True,0.5,0.0,23.5,0,0.5379485550968561,0.63732129420617,0.4653846153846154,847,482,973,True
