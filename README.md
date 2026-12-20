@@ -9,6 +9,8 @@ The task is to fine-tune an LLM with LoRA to correct Ukrainian text. The input i
 |---|---|---|
 | 0.576 | 0.558 | 0.559 |
 
+The report UA-GEC_report_Hospodarskyy.pdf
+
 ## Setup
 
 You need an NVIDIA GPU with about 16 GB of VRAM and Python 3.10 or newer. From the project folder:
@@ -42,6 +44,7 @@ python predict.py --input test.csv --output check.csv --limit 5
 ## Structure
 
 ```
+UA-GEC_report_Hospodarskyy.pdf   the report
 predict.py           inference with the best model
 upload_hf.py         uploads a trained adapter folder to the Hugging Face Hub
 requirements.txt
