@@ -1,3 +1,0 @@
-eval_loss,eval_runtime,eval_samples_per_second,eval_steps_per_second,epoch,step,train_runtime,train_samples_per_second,train_steps_per_second,total_flos,train_loss
-0.3273748457431793,1.3563,1.475,1.475,0.5,2,,,,,
-,,,,0.5,2,6.2622,0.319,0.319,40191637094400.0,0.2363826036453247

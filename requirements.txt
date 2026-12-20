@@ -1,0 +1,10 @@
+torch
+transformers>=5.0
+peft
+accelerate
+bitsandbytes>=0.46.1
+huggingface_hub
+pandas
+tqdm
+flash-linear-attention
+liger-kernel
