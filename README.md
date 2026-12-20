@@ -55,7 +55,7 @@ data/                competition data (train.csv, test.csv), not included
 ### Notebooks
 
 - **setup.ipynb** (Kaggle): EDA, the competition metric, edit categories, the stratified validation split 
-- **02_train_pc_v2.ipynb** (local PC, RTX 5060 Ti 16 GB): the main experiment notebook. It has Qwen3-4B / Qwen3-8B runs, edit-weighted training and the MamayLM attempt
+- **train_pc_v2.ipynb** (local PC, RTX 5060 Ti 16 GB): the main experiment notebook. It has Qwen3-4B / Qwen3-8B runs, edit-weighted training and the MamayLM attempt
 - **qwen3-5-1-3-iterations.ipynb** (Kaggle): the same pipeline adapted for Kaggle. It was used to train the final model `e10_qwen35_4b_ew` on Qwen3.5-4B
 
 To run the notebooks locally, put the competition files in `data/`. On Kaggle they find the input dataset on their own
